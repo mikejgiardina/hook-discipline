@@ -70,7 +70,8 @@ that produced them.
   — verify the state you wanted, not the success of the operation you ran. And
   [why the detection is the interesting half](#the-detection-is-the-interesting-half).
 - [Using these](#using-these) · [why `term-scan.sh` ships without its registry](#term-scansh-ships-without-its-registry-on-purpose)
-- [Status and scope](#status-and-scope) · [License](#license)
+- [Status and scope](#status-and-scope) — a one-way frozen fork, not a mirror
+- [License](#license)
 
 Sections are self-contained; skipping around costs nothing.
 
@@ -574,6 +575,12 @@ This is a **curated extraction**, not a mirror. The private layer it comes from
 has considerably more hooks; the ones tied to a specific project's board,
 release process, or repository topology are not here, because they would be
 neither useful nor comprehensible outside it.
+
+It is also a **one-way frozen fork**. The code was copied out in August 2026 and
+updated here into October, in places by carrying changes across by hand. It is
+now frozen: there is no ongoing sync, so later changes in the private layer will
+not arrive here. The two copies differ, so read this one as a snapshot, not as
+the current state of the layer it came from.
 
 Not affiliated with or endorsed by Anthropic.
 
